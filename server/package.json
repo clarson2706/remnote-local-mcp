@@ -1,0 +1,22 @@
+{
+  "name": "remnote-local-mcp-server",
+  "version": "0.1.0",
+  "description": "Minimal local MCP server for RemNote, paired with the remnote-local-bridge plugin",
+  "type": "module",
+  "bin": { "remnote-local-mcp-server": "dist/index.js" },
+  "files": ["dist"],
+  "scripts": { "build": "tsc", "start": "node dist/index.js", "smoke": "tsx scripts/smoke.ts" },
+  "engines": { "node": ">=20.3" },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.3.1",
+    "ws": "^8.20.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.3.1",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  }
+}

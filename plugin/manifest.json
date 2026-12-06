@@ -1,0 +1,13 @@
+{
+  "manifestVersion": 1,
+  "id": "local-mcp-bridge",
+  "name": "Local MCP Bridge",
+  "author": "Connor Larson",
+  "repoUrl": "https://github.com/clarson2706/remnote-local-mcp",
+  "version": { "major": 0, "minor": 1, "patch": 0 },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "Lets a local MCP server on this computer search, read, create and update notes. Local-only, token-authenticated, no delete.",
+  "requestNative": false,
+  "requiredScopes": [{ "type": "All", "level": "ReadCreateModify" }]
+}
